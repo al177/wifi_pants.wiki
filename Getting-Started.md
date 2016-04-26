@@ -63,3 +63,30 @@ This does mean that the WiFi Pants board is still "live" when the battery is att
 
 WARNING: the /SHDN pin is part of the undervoltage lock-out circuit.  Do not actively drive this signal or add external pull-ups, pull-downs, or other loading.  The resistors on both sides of this signal control the UVLO on and off voltages.  Use only open drain logic if you use external logic like a microcontroller to control the supply.
 
+## Mounting options
+
+There are a couple of different ways the Pi and the WiFi Pants board can be stacked.  You need to decide this before you solder on the headers.
+
+### Pi HAT-style mounting
+
+The WiFi Pants kit comes with a long pin 2x40 socket intended for plugging into HAT compatible Raspberry Pis.  Because this board is not a HAT by definition and does not have an EEPROM, it can be stacked in between a Pi and certain other HATs.  Circles on the silkscreen of the WiFi Pants indicate pins that may conflict with other HATs.  The bold circles are pins that are "owned" by the WiFi Pants and cannot be shared.  Light circled pins can be shared, but caution must be taken to insure that the HAT does not itself "own" that signal.
+
+In this configuration, the included header is mounted below the WiFi Pants and soldered on top.  The included header spacer can be put on top to give clearance for the soldering.  It is recommended that the bold circled pins be clipped after soldering for signal integrity of the SDIO bus between the Pi and WiFi module.
+
+All Raspberry Pi models except the Zero come with the header.  A 2x40 header will need to be soldered on to the Zero before using this method.
+
+The battery input jack and power/UART header can be soldered after the 2x40 HAT connector is soldered, and may be soldered to either side of the board.
+
+The included 2x40 header is the correct height for the usual Pi HAT M2.5x11mm standoffs.  In a pinch, M3 hardware may be used if the WiFi Pants and Raspberry Pi mounting holes are reamed out slightly.
+
+### Pi Zero back-side permanent mounting
+
+Since the Raspberry Pi Zero does not come with a header soldered, the WiFi Pants board can be mounted to the back side of the Pi.  An additional male 2x40 long pin header will need to be purchased to mount it this way.  Insure that the header pins are long enough to stack HATs when fed through the Pi, and that there is sufficient clearance between the top of the Pants board and the back of the Pi such that there is no possibility of components shorting.
+
+This mounting method is permanent as both the WiFi Pants board and Zero will be soldered together through the header.  The other headers (battery, power/UART) will need to be soldered down first.  Each WiFi Pants board is tested before shipment so it should "just work", but any soldering mistakes or post-assembly damage will be difficult to fix.
+
+The usual M2.5x11mm standoffs cannot be used here, so creative application of junk drawer hardware will be necessary for mechanical stability.
+
+### Pi Zero front-side permanent mounting
+
+Like the back-side permanent mounting, but swapping the order of the boards.  All of the same issues apply.
