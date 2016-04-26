@@ -25,6 +25,7 @@ For safety reasons, follow these recommendations when using a lithium battery:
 * Choose a battery that can provide 3 amps at 3.7V continuously safely
 * Use a battery with built-in under and overvoltage protection.  These are often called "protected cells", "PCM", or "PCB".
 * Make sure the battery wires are secured with a properly crimped connector or solder connection
+* If the battery comes with a JST PH connector, make sure the polarity is correct before plugging it into the WiFi Pants
 * Use strain reliefs where possible to prevent battery wires from being yanked off the board
 * Tape over exposed battery connections, specifically the battery + connections on the bottom of the Pants board after the connector is soldered
 * Don't put the battery in a place where it could be crushed or punctured.  Use a protective case for your project and keep the battery secured and protected inside.
@@ -32,4 +33,10 @@ For safety reasons, follow these recommendations when using a lithium battery:
 
 ### Nickel Metal Hydride (NiMh) and primary cells
 
-WiFi Pants can work with off-the-shelf NiMh and primary (disposable alkaline and carbon-zinc) batteries.  
+WiFi Pants can work with off-the-shelf NiMh and primary (disposable alkaline and carbon-zinc) batteries.
+
+For NiMh batteries, please use only 3 cells.  NiMh cells are nominally 1.2V.  But when freshly charged they can reach 1.4V each, which would push the voltage well over 5V in a 4 cell pack.
+
+1.5V alkaline and zinc batteries should also be used in 3 cell packs.  These cells may be used in a 2 cell pack but may shut down prematurely due to the 2.7V undervoltage lock-out.  This lock-out can be disabled by desoldering R8 and R9.
+
+I have used the [3 AAA battery pack from Adafruit](https://www.adafruit.com/products/727) extensively.  It comes with a JST PH plug which fits directly with the one provided in the WiFi Pants kit.  A fresh pair of low self discharge NiMh AAAs lasts a little over 2 hours on a charge powering a Pi Zero and small LED matrix display and actively using WiFi.  [Similar 3 AA packs are available](https://www.adafruit.com/products/771) which can provide much longer run times, but don't come with the plug already on the end of the wires.
