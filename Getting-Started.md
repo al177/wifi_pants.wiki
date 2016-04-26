@@ -1,8 +1,8 @@
 Just bought WiFi Pants for your Raspberry Pi?  Here's what you need to get it going.
 
 # Planning
-- or -
-A Moment Before Your Iron Heats Up
+ _or_
+**A Moment Before Your Iron Heats Up**
 
 You now have in your possession the world's first clothing-themed Raspberry Pi Zero WiFi and power supply add-on.  Please take this time to consider how to use it wisely.
 
@@ -61,7 +61,7 @@ Simply put a switch between pins 1 and 2 of the Power/UART header.  The power su
 
 This does mean that the WiFi Pants board is still "live" when the battery is attached, only 100uA is drawn from the battery as a result of the pull-up resistor while turned off.
 
-WARNING: the /SHDN pin is part of the undervoltage lock-out circuit.  Do not actively drive this signal or add external pull-ups, pull-downs, or other loading.  The resistors on both sides of this signal control the UVLO on and off voltages.  Use only open drain logic if you use external logic like a microcontroller to control the supply.
+**NOTE: ** the /SHDN pin is part of the undervoltage lock-out circuit.  **Do not actively drive this signal or add external pull-ups, pull-downs, or other loading**.  The resistors on both sides of this signal control the UVLO on and off voltages.  Use only open drain logic if you use external logic like a microcontroller to control the supply.
 
 ## Mounting options
 
