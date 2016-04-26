@@ -2,6 +2,7 @@ Just bought WiFi Pants for your Raspberry Pi?  Here's what you need to get it go
 
 # Planning
  _or_
+
 **A Moment Before Your Iron Heats Up**
 
 You now have in your possession the world's first clothing-themed Raspberry Pi Zero WiFi and power supply add-on.  Please take this time to consider how to use it wisely.
