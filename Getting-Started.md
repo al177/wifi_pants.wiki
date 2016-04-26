@@ -91,3 +91,11 @@ The usual M2.5x11mm standoffs cannot be used here, so creative application of ju
 ### Pi Zero front-side permanent mounting
 
 Like the back-side permanent mounting, but swapping the order of the boards.  All of the same issues apply.
+
+## Header options
+
+In addition to the 2x40 HAT connector mentioned above, the WiFi Pants board comes with a 2 pin JST PH connector for a battery and a 5 pin header for the power/UART signals.
+
+Both connectors can be mounted on either side of the board, or not at all.  Battery, switch, and UART wires can be soldered to the appropriate pads on the board instead, though for safety it's best not to solder a battery directly to the board without some kind of other way to disconnect it.
+
+The JST PH connector is keyed, so it must be turned 180 degrees to keep the correct polarity 
