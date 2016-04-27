@@ -13,5 +13,5 @@ Specs:
 * Logic level power off control
 * 2.7V under voltage lock-out for lithium battery and brown-out protection
 * Can be soldered to a Pi Zero from the back side, front side, or can use the included connector to make it removable
-* Includes all headers: 2x20 long header for the Pi connection, 2 pin JST PH keyed locking connector for secure battery input, and 5 pin right angle header for additional power and UART connections
+* Includes all headers: 2x20 stacking for Pi and HATs, 2 pin JST PH battery, and 5 pin power and UART expansion
 * Open source!
