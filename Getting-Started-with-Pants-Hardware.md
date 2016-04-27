@@ -117,3 +117,5 @@ The WiFi antenna extends past the edge of the board so that the signal is not ob
 * Don't plan to stack a HAT on top of the Pants board?  Use flush cutters to snip off all of the pins after soldering.
 * The 2 pin JST battery connector is compatible with most Sparkfun and Adafruit batteries.  Despite that, it pays to check for correct polarity before trying a new battery.
 * There is an outline of the JST connector that matches the correct orientation for each side of the board.  Use it.
+
+Is your WiFi Pants board assembled?  Then move on to [[software|Getting Started with Pants Software]]
