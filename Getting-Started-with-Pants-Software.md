@@ -1,0 +1,1 @@
+Work in progress... Visit the [hackaday.io project](https://hackaday.io/project/8678/instructions) for temporary software setup instructions.
