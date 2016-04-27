@@ -1,3 +1,3 @@
 Welcome to the wifi_pants wiki!
 
-[[Getting Started]]
+[[Getting Started with Pants Hardware]]
