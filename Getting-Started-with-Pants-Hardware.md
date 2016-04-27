@@ -6,8 +6,6 @@ Just bought WiFi Pants for your Raspberry Pi?  Here's what you need to assemble 
 
 **A Moment Before Your Iron Heats Up**
 
-You now have in your possession the world's first clothing-themed Raspberry Pi Zero WiFi and power supply add-on.  Please take this time to consider how to use it wisely.
-
 # Power options
 
 The WiFi Pants board's power supply is designed to run the Pi, attached HATs, and USB devices from a battery.  The converter supplies up to 10 watts to the Pi at 5V, and is 85-95% efficient depending on the battery voltage.  There is a low voltage cutoff that shuts the Pi down if the battery voltage drops below 2.7V to prevent over discharge of batteries.
@@ -42,6 +40,10 @@ For NiMh batteries, please use only 3 cells.  NiMh cells are nominally 1.2V.  Bu
 1.5V alkaline and zinc batteries should also be used in 3 cell packs.  These cells may be used in a 2 cell pack but may shut down prematurely due to the 2.7V undervoltage lock-out.  This lock-out can be disabled by desoldering R8 and R9.
 
 I have used the [3 AAA battery pack from Adafruit](https://www.adafruit.com/products/727) extensively.  It comes with a JST PH plug which fits directly with the one provided in the WiFi Pants kit.  A fresh pair of low self discharge NiMh AAAs lasts a little over 2 hours on a charge powering a Pi Zero and small LED matrix display and actively using WiFi.  [Similar 3 AA packs are available](https://www.adafruit.com/products/771) which can provide much longer run times, but don't come with the plug already on the end of the wires.
+
+## Power connections
+
+Power can be fed into the 2 pin JST connector, or through the PWR_IN and GND pins of the 5 pin power/UART header.  To use the PWR_IN pin, put a solder blob between the pads on the back side of the board marked "PWR_IN isolation".
 
 # Control options
 
@@ -99,4 +101,19 @@ In addition to the 2x40 HAT connector mentioned above, the WiFi Pants board come
 
 Both connectors can be mounted on either side of the board, or not at all.  Battery, switch, and UART wires can be soldered to the appropriate pads on the board instead, though for safety it's best not to solder a battery directly to the board without some kind of other way to disconnect it.
 
-The JST PH connector is keyed, so to keep the correct polarity it must be mounted with the connector end facing towards the edge of the board when on the component side of the board, and towards the inside of the board when on the back side.  
+The JST PH connector is keyed, so to keep the correct polarity it must be mounted with the connector end facing towards the edge of the board when on the component side of the board, and towards the inside of the board when on the back side.
+
+# Heat considerations
+
+The power supply components on the WiFi Pants board can get quite hot when running at the full 10W load.  The TPS61232 chip can reach over 80C when operating.  Although this is normal, make sure to leave clearance around the inductor and chip and try to allow some airflow around the entire board.  The chip has a 100C thermal cutoff to prevent thermal runaway.
+
+# RF / WiFi considerations
+
+The WiFi antenna extends past the edge of the board so that the signal is not obstructed when stacked on a Pi along with a HAT.  Metal standoffs and larger (B+, 2B, 3B) Pis should not affect the antenna performance.  Choose a case that is RF transparent at 2.4GHz (most plastics) and keep screws, wires, and other metal items away from the antenna.
+
+# Assembly tips
+
+* When soldering the included 2x40 header, put some flux on the PCB pads before inserting the connector.  Touch the iron only to the junction with the PCB, and use just enough solder to fill the hole.  Big blobs or stray solder on the pins will make it hard to stack HATs on top.
+* Don't plan to stack a HAT on top of the Pants board?  Use flush cutters to snip off all of the pins after soldering.
+* The 2 pin JST battery connector is compatible with most Sparkfun and Adafruit batteries.  Despite that, it pays to check for correct polarity before trying a new battery.
+* There is an outline of the JST connector that matches the correct orientation for each side of the board.  Use it.
