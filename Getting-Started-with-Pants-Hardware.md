@@ -6,6 +6,14 @@ Just bought WiFi Pants for your Raspberry Pi?  Here's what you need to assemble 
 
 **A Moment Before Your Iron Heats Up**
 
+# Included Parts
+
+![](http://imgur.com/VSyZSNp)
+
+![](http://imgur.com/43AkxF7)
+
+The WiFi Pants board should include one 40 pin header, one 5 pin header, and one 2 pin JST power header.
+
 # Power options
 
 The WiFi Pants board's power supply is designed to run the Pi, attached HATs, and USB devices from a battery.  The converter supplies up to 10 watts to the Pi at 5V, and is 85-95% efficient depending on the battery voltage.  There is a low voltage cutoff that shuts the Pi down if the battery voltage drops below 2.7V to prevent over discharge of batteries.
@@ -73,6 +81,8 @@ There are a couple of different ways the Pi and the WiFi Pants board can be stac
 
 ## Pi HAT-style mounting
 
+![](http://imgur.com/Fn1jkCh)
+
 The WiFi Pants kit comes with a long pin 2x40 socket intended for plugging into HAT compatible Raspberry Pis.  Because this board is not a HAT by definition and does not have an EEPROM, it can be stacked in between a Pi and certain other HATs.  Circles on the silkscreen of the WiFi Pants indicate pins that may conflict with other HATs.  The bold circles are pins that are "owned" by the WiFi Pants and cannot be shared.  Light circled pins can be shared, but caution must be taken to insure that the HAT does not itself "own" that signal.
 
 In this configuration, the included header is mounted below the WiFi Pants and soldered on top.  The included header spacer can be put on top to give clearance for the soldering.  It is recommended that the bold circled pins be clipped after soldering for signal integrity of the SDIO bus between the Pi and WiFi module.
@@ -85,6 +95,8 @@ The included 2x40 header is the correct height for the usual Pi HAT M2.5x11mm st
 
 ## Pi Zero back-side permanent mounting
 
+![](http://imgur.com/6RPmTut)
+
 Since the Raspberry Pi Zero does not come with a header soldered, the WiFi Pants board can be mounted to the back side of the Pi.  An additional male 2x40 long pin header will need to be purchased to mount it this way.  Insure that the header pins are long enough to stack HATs when fed through the Pi, and that there is sufficient clearance between the top of the Pants board and the back of the Pi such that there is no possibility of components shorting.
 
 This mounting method is permanent as both the WiFi Pants board and Zero will be soldered together through the header.  The other headers (battery, power/UART) will need to be soldered down first.  Each WiFi Pants board is tested before shipment so it should "just work", but any soldering mistakes or post-assembly damage will be difficult to fix.
@@ -93,9 +105,13 @@ The usual M2.5x11mm standoffs cannot be used here, so creative application of ju
 
 ## Pi Zero front-side permanent mounting
 
+![](http://imgur.com/16Zn7tU)
+
 Like the back-side permanent mounting, but swapping the order of the boards.  All of the same issues apply.
 
 # Header options
+
+![](http://imgur.com/21FnqPK)
 
 In addition to the 2x40 HAT connector mentioned above, the WiFi Pants board comes with a 2 pin JST PH connector for a battery and a 5 pin header for the power/UART signals.
 
@@ -112,6 +128,8 @@ The power supply components on the WiFi Pants board can get quite hot when runni
 The WiFi antenna extends past the edge of the board so that the signal is not obstructed when stacked on a Pi along with a HAT.  Metal standoffs and larger (B+, 2B, 3B) Pis should not affect the antenna performance.  Choose a case that is RF transparent at 2.4GHz (most plastics) and keep screws, wires, and other metal items away from the antenna.
 
 # Assembly tips
+
+![](http://imgur.com/mj5uG5N)
 
 * When soldering the included 2x40 header, put some flux on the PCB pads before inserting the connector.  Touch the iron only to the junction with the PCB, and use just enough solder to fill the hole.  Big blobs or stray solder on the pins will make it hard to stack HATs on top.
 * Don't plan to stack a HAT on top of the Pants board?  Use flush cutters to snip off all of the pins after soldering.
