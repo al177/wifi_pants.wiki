@@ -81,7 +81,7 @@ There are a couple of different ways the Pi and the WiFi Pants board can be stac
 
 ## Pi HAT-style mounting
 
-![](http://imgur.com/Fn1jkCh)
+![](http://i.imgur.com/Fn1jkCh.jpg)
 
 The WiFi Pants kit comes with a long pin 2x40 socket intended for plugging into HAT compatible Raspberry Pis.  Because this board is not a HAT by definition and does not have an EEPROM, it can be stacked in between a Pi and certain other HATs.  Circles on the silkscreen of the WiFi Pants indicate pins that may conflict with other HATs.  The bold circles are pins that are "owned" by the WiFi Pants and cannot be shared.  Light circled pins can be shared, but caution must be taken to insure that the HAT does not itself "own" that signal.
 
