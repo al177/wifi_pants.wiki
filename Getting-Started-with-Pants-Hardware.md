@@ -95,7 +95,7 @@ The included 2x40 header is the correct height for the usual Pi HAT M2.5x11mm st
 
 ## Pi Zero back-side permanent mounting
 
-![](http://imgur.com/6RPmTut)
+![](http://i.imgur.com/6RPmTut.jpg)
 
 Since the Raspberry Pi Zero does not come with a header soldered, the WiFi Pants board can be mounted to the back side of the Pi.  An additional male 2x40 long pin header will need to be purchased to mount it this way.  Insure that the header pins are long enough to stack HATs when fed through the Pi, and that there is sufficient clearance between the top of the Pants board and the back of the Pi such that there is no possibility of components shorting.
 
@@ -105,13 +105,13 @@ The usual M2.5x11mm standoffs cannot be used here, so creative application of ju
 
 ## Pi Zero front-side permanent mounting
 
-![](http://imgur.com/16Zn7tU)
+![](http://i.imgur.com/16Zn7tU.jpg)
 
 Like the back-side permanent mounting, but swapping the order of the boards.  All of the same issues apply.
 
 # Header options
 
-![](http://imgur.com/21FnqPK)
+![](http://i.imgur.com/21FnqPK.jpg)
 
 In addition to the 2x40 HAT connector mentioned above, the WiFi Pants board comes with a 2 pin JST PH connector for a battery and a 5 pin header for the power/UART signals.
 
@@ -129,7 +129,7 @@ The WiFi antenna extends past the edge of the board so that the signal is not ob
 
 # Assembly tips
 
-![](http://imgur.com/mj5uG5N)
+![](http://i.imgur.com/mj5uG5N.jpg)
 
 * When soldering the included 2x40 header, put some flux on the PCB pads before inserting the connector.  Touch the iron only to the junction with the PCB, and use just enough solder to fill the hole.  Big blobs or stray solder on the pins will make it hard to stack HATs on top.
 * Don't plan to stack a HAT on top of the Pants board?  Use flush cutters to snip off all of the pins after soldering.
