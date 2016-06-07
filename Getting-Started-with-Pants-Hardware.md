@@ -8,9 +8,9 @@ Just bought WiFi Pants for your Raspberry Pi?  Here's what you need to assemble 
 
 # Included Parts
 
-![](http://imgur.com/VSyZSNp)
+![](http://i.imgur.com/VSyZSNp.jpg)
 
-![](http://imgur.com/43AkxF7)
+![](http://i.imgur.com/43AkxF7.jpg)
 
 The WiFi Pants board should include one 40 pin header, one 5 pin header, and one 2 pin JST power header.
 
